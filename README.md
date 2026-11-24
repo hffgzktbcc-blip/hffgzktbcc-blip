@@ -2,6 +2,13 @@
 
 Independent developer working on emulation, binary translation and systems tools, mostly in Rust.
 
+#### 🎓 Education
+
+- Degree in Clinical and Industrial Psychology
+- Honours in Counselling Psychology, with a major in Research Methodology
+- Master's-level study in Research Psychology (not completed)
+- PGCE (Postgraduate Certificate in Education)
+
 #### ⚙️ [Ounce-Core](https://github.com/hffgzktbcc-blip/ounce-core)
 
 Ounce-Core runs supported ARM64 (AArch64) programs on three CPU engines: an interpreter, a Tier-3 block engine and a Tier-4 native recompiler. It compares their results with references recorded on real ARM64 hardware, so you can see where an emulator, compiler or library goes wrong.
